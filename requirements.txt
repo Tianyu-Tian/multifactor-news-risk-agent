@@ -1,0 +1,7 @@
+# The offline demo and public tests use NumPy and pandas.
+numpy>=1.26,<3
+pandas>=2.2,<3
+
+# Prepared portfolio inputs and optional news retrieval.
+pyarrow>=16
+httpx>=0.28,<0.29
